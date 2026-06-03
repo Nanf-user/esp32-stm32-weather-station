@@ -1,0 +1,23 @@
+# ===== ESP32 (PlatformIO) =====
+esp32/.pio/
+esp32/src/secrets.h
+
+# ===== STM32 (Keil MDK) =====
+stm32/OBJ/
+stm32/**/*.o
+stm32/**/*.d
+stm32/**/*.crf
+stm32/**/*.axf
+stm32/**/*.hex
+stm32/**/*.dep
+stm32/**/*.uvguix.*
+stm32/**/*.uvoptx
+stm32/**/JLinkSettings.ini
+stm32/**/DebugConfig/
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*~
